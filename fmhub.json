@@ -1,0 +1,8 @@
+{
+  "what": "Ten FM-1 Multiverse instruments in one firmware. At power-on pick K-Tea, Maradonna, Manhattan, Maestr0, Wa-Tur, G0 Han, Melt with Miami, C0D3 4H, Mo Art Feud or BoleTE. Each keeps its own sound engine, visuals, controls and saves.",
+  "author": "Matias Gay",
+  "kinds": ["synth"],
+  "play": "https://matiasg-rgb.github.io/fm1-multiverse/",
+  "image": "docs/card.png",
+  "color": "#FF9094"
+}

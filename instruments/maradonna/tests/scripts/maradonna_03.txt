@@ -1,0 +1,29 @@
+2500 shot
+6000 keys 0x91
+7500 shot
+8000 btn 11
+9500 shot
+9600 keys 0x4211
+11500 shot
+12000 btn 6
+13500 shot
+14000 btn 6
+15500 shot
+16000 btn 6
+16100 keys 0
+16200 btn 11
+17000 enc 6 1
+21000 keys 0x249
+22500 shot
+23000 btn 2
+24500 shot
+25000 keys 0
+26000 enc 6 1
+30000 keys 0x1111
+31500 shot
+32500 keys 0
+33000 enc 6 3
+38000 keys 0x2222
+39500 shot
+40500 keys 0
+41000 end

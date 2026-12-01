@@ -1,0 +1,13 @@
+1000 shot
+2500 keys 0x2
+4000 shot
+4100 btn 8
+4300 btn 6
+6000 shot
+6100 btn 6
+7600 shot
+7700 btn 6
+9800 shot
+9900 btn 6
+12000 shot
+12500 end
