@@ -1,0 +1,30 @@
+name: Import source from release
+# One-off: unpacks the source zip attached to release v1.0.0 into the repository and points the tag at it.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.event_name == 'workflow_dispatch' || github.event.release.tag_name == 'v1.0.0'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Unpack the source tree and tag it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v1.0.0 -p 'fm1-multiverse-combined-v1.0.0-source.zip' -D /tmp
+          rm -f README.md
+          unzip -o -q /tmp/fm1-multiverse-combined-v1.0.0-source.zip -d .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- . ':!.github'
+          git commit -m "Add FM-1 Multiverse combined firmware source (v1.0.0)"
+          git push origin main
+          git tag -f v1.0.0
+          git push -f origin v1.0.0
