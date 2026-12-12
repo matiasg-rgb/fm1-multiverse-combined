@@ -39,6 +39,10 @@ The JieLi toolchain is Linux x86-64 only (`tools/get_toolchain.sh`). The build w
 
 BoleTE's original C source was lost; only its browser (WebAssembly) edition survived. `instruments/bolete` is a reconstruction from that edition: all 78 of its functions compile to the same code as the original, and in side-by-side runs its sound, screen and LEDs are identical.
 
+## Featured
+
+- [FM-1 Multiverse: 12 free audiovisual instruments for the M-VAVE FM-1](https://thesynthsource.com/fm-1-multiverse/), a spotlight by Bernardo de Azevedo on The Synth Source
+
 ## Licence and credits
 
 GPL-3.0-only, like all of its parts (see `LICENSE` and `LICENSING.md`). Built on Dinghy / Felucca (Leo Kuroshita, Hügelton Instruments; zvenson). M-VAVE has not endorsed this independent project.
