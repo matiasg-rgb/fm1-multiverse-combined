@@ -43,6 +43,13 @@ BoleTE's original C source was lost; only its browser (WebAssembly) edition surv
 
 - [FM-1 Multiverse: 12 free audiovisual instruments for the M-VAVE FM-1](https://thesynthsource.com/fm-1-multiverse/), a spotlight by Bernardo de Azevedo on The Synth Source
 
+## Sounds and images
+
+- The audio slices in Melt with Miami are my own recordings.
+- The video frames in Pr0 Blem (`video_assets.h`) come from images I created myself. They do not show real people.
+
+Both are released with the rest of the project under the licence below.
+
 ## Licence and credits
 
 GPL-3.0-only, like all of its parts (see `LICENSE` and `LICENSING.md`). Built on Dinghy / Felucca (Leo Kuroshita, Hügelton Instruments; zvenson). M-VAVE has not endorsed this independent project.
