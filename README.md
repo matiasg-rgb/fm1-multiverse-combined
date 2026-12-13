@@ -46,7 +46,7 @@ BoleTE's original C source was lost; only its browser (WebAssembly) edition surv
 ## Sounds and images
 
 - The audio slices in Melt with Miami are my own recordings.
-- The video frames in Pr0 Blem (`video_assets.h`) come from images I created myself. They do not show real people.
+- The video frames in Pr0 Blem (`video_assets.h`) come from images I created myself. They do not show real people. Its audio comes from my own music, the same recordings used in Melt with Miami.
 
 Both are released with the rest of the project under the licence below.
 
