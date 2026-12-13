@@ -42,6 +42,7 @@ BoleTE's original C source was lost; only its browser (WebAssembly) edition surv
 ## Featured
 
 - [FM-1 Multiverse: 12 free audiovisual instruments for the M-VAVE FM-1](https://thesynthsource.com/fm-1-multiverse/), a spotlight by Bernardo de Azevedo on The Synth Source
+- [FM-1 Multiverse 1.0 Brings 12 New Audiovisual Instruments To M-VAVE FM-1](https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/), Synthtopia
 
 ## Sounds and images
 
